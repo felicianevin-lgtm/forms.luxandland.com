@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pre-Listing Questionnaire</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,500&family=Montserrat:wght@400;500&family=Jost:wght@300;400;500&display=swap">
+<style>
+  :root { --ink:#1E1B17; --paper:#FCFBF8; --gold:#B19A55; --gold-soft:#C9BB9C; --muted:#6E675C; --hairline:#E5DFD2; --band:#0E0D0B; --card:#FFFFFF; }
+  * { box-sizing:border-box; } html,body { margin:0; padding:0; }
+  body { background:var(--paper); color:var(--ink); font-family:'Jost','Segoe UI',sans-serif; font-weight:300; }
+  .band { background:var(--band); color:#fff; padding:2.6rem 1.5rem 2.3rem; text-align:center; }
+  .band .eyebrow { font-family:'Montserrat',sans-serif; font-weight:500; font-size:.7rem; letter-spacing:.38em; text-indent:.38em; color:var(--gold-soft); }
+  .band h1 { font-family:'Cormorant Garamond',Georgia,serif; font-weight:500; font-size:clamp(2rem,5vw,2.8rem); letter-spacing:.03em; margin:.5rem 0 0; }
+  .band .sub { font-family:'Cormorant Garamond',serif; font-style:italic; font-size:1rem; color:#CFC7B8; margin:.7rem auto 0; max-width:36rem; }
+  .wrap { max-width:46rem; margin:0 auto; padding:1.2rem 1.25rem 4rem; }
+  .sec { background:var(--card); border:1px solid var(--hairline); border-radius:3px; margin-top:1rem; padding:.4rem 1.15rem 1.15rem; }
+  .sec h2 { display:flex; align-items:center; gap:.8rem; font-family:'Montserrat',sans-serif; font-weight:500; font-size:.74rem; letter-spacing:.22em; text-transform:uppercase; color:var(--gold); margin:.8rem 0 .1rem; }
+  .sec h2::after { content:''; flex:1; height:1px; background:var(--hairline); }
+  .sec .help { font-family:'Cormorant Garamond',serif; font-style:italic; font-size:.95rem; color:var(--muted); margin:.4rem 0 0; }
+  .f { margin-top:.95rem; }
+  .f > label.t { display:block; font-family:'Montserrat',sans-serif; font-size:.6rem; letter-spacing:.16em; text-transform:uppercase; color:var(--muted); margin-bottom:.32rem; }
+  .f > label.t .req { color:var(--gold); }
+  input[type=text],input[type=email],textarea,select { font-family:'Jost',sans-serif; font-weight:300; font-size:.95rem; color:var(--ink); background:#FDFCF9; border:1px solid var(--hairline); border-radius:2px; padding:.45rem .6rem; outline:none; width:100%; }
+  input:focus,textarea:focus,select:focus { border-color:var(--gold); }
+  textarea { min-height:3.4rem; resize:vertical; }
+  .opts { display:flex; flex-wrap:wrap; gap:.4rem; }
+  .opts label { font-size:.8rem; font-weight:400; color:var(--muted); background:#fff; border:1px solid var(--hairline); border-radius:999px; padding:.25rem .7rem; cursor:pointer; user-select:none; }
+  .opts input { position:absolute; opacity:0; pointer-events:none; }
+  .opts label:has(input:checked) { background:var(--band); border-color:var(--band); color:#fff; }
+  .gridrow { display:grid; grid-template-columns:1fr auto; gap:.35rem 1rem; align-items:center; margin-top:.55rem; }
+  .gridrow .nm { font-size:.92rem; }
+  .submitrow { margin-top:1.6rem; text-align:center; }
+  .submitrow button { font-family:'Montserrat',sans-serif; font-weight:500; font-size:.72rem; letter-spacing:.24em; text-transform:uppercase; color:#fff; background:var(--band); border:1px solid var(--band); border-radius:999px; padding:.85rem 2.4rem; cursor:pointer; }
+  .submitrow button:hover { background:#2a261f; }
+  .submitrow .note { font-family:'Cormorant Garamond',serif; font-style:italic; font-size:.9rem; color:var(--muted); margin-top:.7rem; }
+  .thanks { display:none; text-align:center; padding:4rem 1rem; }
+  .thanks .big { font-family:'Cormorant Garamond',serif; font-weight:500; font-size:2rem; }
+  .thanks p { color:var(--muted); font-size:1rem; margin-top:.8rem; }
+  .thanks .rule { width:1.5in; height:1px; background:var(--gold-soft); margin:1.2rem auto 0; }
+  .foot { margin-top:2.5rem; border-top:1px solid var(--hairline); padding-top:1.4rem; text-align:center; }
+  .foot .agent { font-family:'Montserrat',sans-serif; font-weight:500; font-size:.78rem; letter-spacing:.3em; text-indent:.3em; text-transform:uppercase; }
+  .foot .title { font-family:'Montserrat',sans-serif; font-size:.58rem; letter-spacing:.3em; text-indent:.3em; text-transform:uppercase; color:var(--gold); margin-top:.4rem; }
+  .foot .contact { font-size:.82rem; color:var(--muted); margin-top:.55rem; }
+</style></head><body>
+<header class="band">
+  <div class="eyebrow">CINDY LITZINGER &middot; LUXURY AND LAND &middot; EXP REALTY</div>
+  <h1>Pre-Listing Questionnaire</h1>
+  <div class="sub">A few questions before our appointment &mdash; your answers help us hit the ground running.</div>
+</header>
+<div class="wrap">
+  <div id="formwrap"><form id="gf" action="https://docs.google.com/forms/d/e/1FAIpQLSetfjLZPiHrvYD59gfbj0ISDicUFo3Q8CHkCBrDIgSgJarsPA/formResponse" method="POST" target="gf_iframe">
+<input type="hidden" name="pageHistory" value="0,1,2,3,4,5,6,7">
+<div class="sec">
+<div class="f"><label class="t">Your email <span class="req">*</span></label><input type="email" name="emailAddress" required id="emailfield"></div>
+<input type="hidden" name="entry.1467055384" id="emailmirror">
+<div class="f"><label class="t">Property address <span class="req">*</span></label><input type="text" name="entry.827552136" required></div>
+<div class="f"><label class="t">Seller name(s) <span class="req">*</span></label><input type="text" name="entry.1345065087" required></div>
+<div class="f"><label class="t">Best phone number</label><input type="text" name="entry.1963402988"></div>
+<div class="f"><label class="t">OK to text you?</label><span class="opts"><label><input type="radio" name="entry.1121906251" value="Yes">Yes</label><label><input type="radio" name="entry.1121906251" value="No">No</label></span></div>
+</div>
+<div class="sec"><h2>Your Story</h2>
+<div class="f"><label class="t">What improvements have you made to the home?</label><textarea name="entry.43762474"></textarea></div>
+<div class="f"><label class="t">What are your favorite features? Least favorite?</label><textarea name="entry.1665636957"></textarea></div>
+<div class="f"><label class="t">Why did you decide to buy this home?</label><textarea name="entry.90383954"></textarea></div>
+<div class="f"><label class="t">Where are you moving?</label><input type="text" name="entry.830175175"></div>
+<div class="f"><label class="t">Would you like an agent referral where you are headed?</label><span class="opts"><label><input type="radio" name="entry.660936438" value="Yes">Yes</label><label><input type="radio" name="entry.660936438" value="No">No</label></span></div>
+<div class="f"><label class="t">Why are you moving?</label><textarea name="entry.1487101298"></textarea></div>
+<div class="f"><label class="t">By what date would you like the home sold?</label><input type="text" name="entry.822519915"></div>
+<div class="f"><label class="t">What is important about this move, to you?</label><textarea name="entry.985506863"></textarea></div>
+<div class="f"><label class="t">When did you last sell a home?</label><input type="text" name="entry.705324011"></div>
+<div class="f"><label class="t">What did you like or dislike about that process?</label><textarea name="entry.1579046643"></textarea></div>
+<div class="f"><label class="t">What qualities are you looking for in a REALTOR®?</label><textarea name="entry.750897930"></textarea></div>
+</div>
+<div class="sec"><h2>What Stays / What Goes</h2>
+<p class="help">For each item: does it stay with the home, go with you, or is it negotiable?</p><div>
+<div class="gridrow"><span class="nm">Washer</span><span class="opts"><label><input type="radio" name="entry.1748737277" value="Stays">Stays</label><label><input type="radio" name="entry.1748737277" value="Goes">Goes</label><label><input type="radio" name="entry.1748737277" value="Negotiable">Negotiable</label></span></div>
+<div class="gridrow"><span class="nm">Dryer</span><span class="opts"><label><input type="radio" name="entry.423806869" value="Stays">Stays</label><label><input type="radio" name="entry.423806869" value="Goes">Goes</label><label><input type="radio" name="entry.423806869" value="Negotiable">Negotiable</label></span></div>
+<div class="gridrow"><span class="nm">Refrigerator</span><span class="opts"><label><input type="radio" name="entry.1598056236" value="Stays">Stays</label><label><input type="radio" name="entry.1598056236" value="Goes">Goes</label><label><input type="radio" name="entry.1598056236" value="Negotiable">Negotiable</label></span></div>
+<div class="gridrow"><span class="nm">Range / Oven</span><span class="opts"><label><input type="radio" name="entry.831330677" value="Stays">Stays</label><label><input type="radio" name="entry.831330677" value="Goes">Goes</label><label><input type="radio" name="entry.831330677" value="Negotiable">Negotiable</label></span></div>
+<div class="gridrow"><span class="nm">Spa</span><span class="opts"><label><input type="radio" name="entry.1367148601" value="Stays">Stays</label><label><input type="radio" name="entry.1367148601" value="Goes">Goes</label><label><input type="radio" name="entry.1367148601" value="Negotiable">Negotiable</label></span></div>
+<div class="gridrow"><span class="nm">Fountain</span><span class="opts"><label><input type="radio" name="entry.2114626660" value="Stays">Stays</label><label><input type="radio" name="entry.2114626660" value="Goes">Goes</label><label><input type="radio" name="entry.2114626660" value="Negotiable">Negotiable</label></span></div>
+<div class="gridrow"><span class="nm">Mounted TVs &amp; brackets</span><span class="opts"><label><input type="radio" name="entry.1304874308" value="Stays">Stays</label><label><input type="radio" name="entry.1304874308" value="Goes">Goes</label><label><input type="radio" name="entry.1304874308" value="Negotiable">Negotiable</label></span></div>
+<div class="gridrow"><span class="nm">Window coverings</span><span class="opts"><label><input type="radio" name="entry.68014029" value="Stays">Stays</label><label><input type="radio" name="entry.68014029" value="Goes">Goes</label><label><input type="radio" name="entry.68014029" value="Negotiable">Negotiable</label></span></div>
+<div class="gridrow"><span class="nm">Shed / Playset</span><span class="opts"><label><input type="radio" name="entry.574334054" value="Stays">Stays</label><label><input type="radio" name="entry.574334054" value="Goes">Goes</label><label><input type="radio" name="entry.574334054" value="Negotiable">Negotiable</label></span></div>
+<div class="gridrow"><span class="nm">Potted plants</span><span class="opts"><label><input type="radio" name="entry.1045262994" value="Stays">Stays</label><label><input type="radio" name="entry.1045262994" value="Goes">Goes</label><label><input type="radio" name="entry.1045262994" value="Negotiable">Negotiable</label></span></div>
+</div>
+</div>
+<div class="sec"><h2>Home Systems &amp; Ages</h2>
+<div class="f"><label class="t">HVAC age</label><input type="text" name="entry.495028772"></div>
+<div class="f"><label class="t">Roof age</label><input type="text" name="entry.390414237"></div>
+<div class="f"><label class="t">Water heater age</label><input type="text" name="entry.353993993"></div>
+<div class="f"><label class="t">Is the water heater tankless?</label><span class="opts"><label><input type="radio" name="entry.960637750" value="Yes">Yes</label><label><input type="radio" name="entry.960637750" value="No">No</label><label><input type="radio" name="entry.960637750" value="Not sure">Not sure</label></span></div>
+<div class="f"><label class="t">Is the home on a well?</label><span class="opts"><label><input type="radio" name="entry.781935906" value="Yes">Yes</label><label><input type="radio" name="entry.781935906" value="No">No</label></span></div>
+<div class="f"><label class="t">If well: when was it last inspected?</label><input type="text" name="entry.2110559381"></div>
+<div class="f"><label class="t">Is the home on septic?</label><span class="opts"><label><input type="radio" name="entry.949857816" value="Yes">Yes</label><label><input type="radio" name="entry.949857816" value="No">No</label></span></div>
+<div class="f"><label class="t">If septic: when was it last pumped?</label><input type="text" name="entry.723323825"></div>
+<div class="f"><label class="t">Propane?</label><span class="opts"><label><input type="radio" name="entry.1260722833" value="Yes — leased tank">Yes — leased tank</label><label><input type="radio" name="entry.1260722833" value="Yes — owned tank">Yes — owned tank</label><label><input type="radio" name="entry.1260722833" value="No">No</label></span></div>
+<div class="f"><label class="t">Propane company (if any)</label><input type="text" name="entry.2085597745"></div>
+<div class="f"><label class="t">Internet provider</label><input type="text" name="entry.74563022"></div>
+<div class="f"><label class="t">Homeowners insurance provider</label><input type="text" name="entry.866693874"></div>
+<div class="f"><label class="t">Smoke detectors present?</label><span class="opts"><label><input type="radio" name="entry.724011598" value="Yes">Yes</label><label><input type="radio" name="entry.724011598" value="No">No</label><label><input type="radio" name="entry.724011598" value="Not sure">Not sure</label></span></div>
+<div class="f"><label class="t">Carbon-monoxide detectors present?</label><span class="opts"><label><input type="radio" name="entry.529007385" value="Yes">Yes</label><label><input type="radio" name="entry.529007385" value="No">No</label><label><input type="radio" name="entry.529007385" value="Not sure">Not sure</label></span></div>
+</div>
+<div class="sec"><h2>Solar &amp; Leased Equipment</h2>
+<div class="f"><label class="t">Does the home have solar?</label><span class="opts"><label><input type="radio" name="entry.1451939080" value="Yes — owned">Yes — owned</label><label><input type="radio" name="entry.1451939080" value="Yes — leased">Yes — leased</label><label><input type="radio" name="entry.1451939080" value="Yes — Power Purchase Agreement">Yes — Power Purchase Agreement</label><label><input type="radio" name="entry.1451939080" value="Yes — purchased with personal loan">Yes — purchased with personal loan</label><label><input type="radio" name="entry.1451939080" value="No">No</label></span></div>
+<div class="f"><label class="t">If leased/PPA: monthly payment</label><input type="text" name="entry.1243608578"></div>
+<div class="f"><label class="t">Solar company</label><input type="text" name="entry.2085158478"></div>
+<div class="f"><label class="t">Any other leased or financed equipment? (water softener, propane tank, alarm — item / company / owned or leased)</label><textarea name="entry.2003936658"></textarea></div>
+</div>
+<div class="sec"><h2>Cameras &amp; Recording</h2>
+<div class="f"><label class="t">Are there active cameras, video doorbells, or audio recording on the property?</label><span class="opts"><label><input type="radio" name="entry.2112679212" value="Yes">Yes</label><label><input type="radio" name="entry.2112679212" value="No">No</label></span></div>
+<div class="f"><label class="t">If yes: where?</label><input type="text" name="entry.1600962506"></div>
+<div class="f"><label class="t">Do the cameras stay with the house?</label><span class="opts"><label><input type="radio" name="entry.260616332" value="Stay">Stay</label><label><input type="radio" name="entry.260616332" value="Go with us">Go with us</label><label><input type="radio" name="entry.260616332" value="Does not apply">Does not apply</label></span></div>
+</div>
+<div class="sec"><h2>HOA / Association</h2>
+<div class="f"><label class="t">Is there an HOA or association?</label><span class="opts"><label><input type="radio" name="entry.1070937778" value="Yes">Yes</label><label><input type="radio" name="entry.1070937778" value="No">No</label></span></div>
+<div class="f"><label class="t">Dues amount</label><input type="text" name="entry.247291875"></div>
+<div class="f"><label class="t">Dues frequency</label><span class="opts"><label><input type="radio" name="entry.1840922718" value="Monthly">Monthly</label><label><input type="radio" name="entry.1840922718" value="Quarterly">Quarterly</label><label><input type="radio" name="entry.1840922718" value="Semi-Annual">Semi-Annual</label><label><input type="radio" name="entry.1840922718" value="Annually">Annually</label></span></div>
+<div class="f"><label class="t">Is membership mandatory?</label><span class="opts"><label><input type="radio" name="entry.743622249" value="Yes">Yes</label><label><input type="radio" name="entry.743622249" value="No">No</label></span></div>
+<div class="f"><label class="t">What do the dues cover?</label><span class="opts"><label><input type="checkbox" name="entry.2133882872" value="Common areas">Common areas</label><label><input type="checkbox" name="entry.2133882872" value="Pool">Pool</label><label><input type="checkbox" name="entry.2133882872" value="Trash">Trash</label><label><input type="checkbox" name="entry.2133882872" value="Water">Water</label><label><input type="checkbox" name="entry.2133882872" value="Sewer">Sewer</label><label><input type="checkbox" name="entry.2133882872" value="Insurance">Insurance</label><label><input type="checkbox" name="entry.2133882872" value="Exterior maintenance">Exterior maintenance</label><label><input type="checkbox" name="entry.2133882872" value="Grounds">Grounds</label><label><input type="checkbox" name="entry.2133882872" value="Management">Management</label><label><input type="checkbox" name="entry.2133882872" value="Security">Security</label><label><input type="checkbox" name="entry.2133882872" value="Roof">Roof</label><label><input type="checkbox" name="entry.2133882872" value="Road">Road</label><label><input type="checkbox" name="entry.2133882872" value="Cable/Internet">Cable/Internet</label><label><input type="checkbox" name="entry.2133882872" value="Other">Other</label></span></div>
+<div class="f"><label class="t">Association name</label><input type="text" name="entry.550706868"></div>
+<div class="f"><label class="t">Association phone / management company</label><input type="text" name="entry.540606899"></div>
+<div class="f"><label class="t">Amenities (clubhouse, gym, tennis, trails, gate…)</label><input type="text" name="entry.1133393821"></div>
+<div class="f"><label class="t">Any current special assessment or litigation?</label><span class="opts"><label><input type="radio" name="entry.1286809337" value="Yes">Yes</label><label><input type="radio" name="entry.1286809337" value="No">No</label><label><input type="radio" name="entry.1286809337" value="Unknown">Unknown</label></span></div>
+</div>
+<div class="sec"><h2>Living &amp; Showings</h2>
+<div class="f"><label class="t">Who lives in the home?</label><span class="opts"><label><input type="radio" name="entry.1751943577" value="Owner">Owner</label><label><input type="radio" name="entry.1751943577" value="Tenant">Tenant</label><label><input type="radio" name="entry.1751943577" value="Vacant">Vacant</label></span></div>
+<div class="f"><label class="t">Pets on the property?</label><span class="opts"><label><input type="radio" name="entry.1147560537" value="Yes">Yes</label><label><input type="radio" name="entry.1147560537" value="No">No</label></span></div>
+<div class="f"><label class="t">Pet types &amp; names</label><input type="text" name="entry.92551728"></div>
+<div class="f"><label class="t">Plan for pets during showings (crated, removed, in the yard…)</label><textarea name="entry.81290783"></textarea></div>
+<div class="f"><label class="t">How much notice do you need to step out for a showing?</label><span class="opts"><label><input type="radio" name="entry.983298628" value="None">None</label><label><input type="radio" name="entry.983298628" value="1 hour">1 hour</label><label><input type="radio" name="entry.983298628" value="2 hours">2 hours</label><label><input type="radio" name="entry.983298628" value="4 hours">4 hours</label><label><input type="radio" name="entry.983298628" value="24 hours">24 hours</label></span></div>
+<div class="f"><label class="t">Any restricted hours or days for showings?</label><input type="text" name="entry.635027875"></div>
+<div class="f"><label class="t">Availability / access notes for our vendors (photographer, stager, sign installer, inspector)</label><textarea name="entry.340967510"></textarea></div>
+</div>
+<div class="submitrow"><button type="submit">Submit</button><p class="note">Skip anything that doesn&rsquo;t apply &mdash; every answer helps.</p><p class="note" id="savenote" style="margin-top:.2rem"></p></div>
+</form></div>
+  <div class="thanks" id="thanks">
+    <div class="big">Thank you.</div>
+    <p>Your answers are in &mdash; we&rsquo;ll take it from here.<br>Anything you want to add later, just reply to our email.</p>
+    <div class="rule"></div>
+  </div>
+  <footer class="foot">
+  <div class="agent">Cindy Litzinger</div>
+  <div class="title">REALTOR&reg; &middot; Luxury Real Estate &middot; eXp Realty</div>
+  <div class="contact">805.478.1412 &middot; cindy@luxandland.com &middot; luxandland.com</div>
+  <div class="contact" style="font-size:.7rem;margin-top:.3rem;">Lic. # 2055885 &middot; Broker Lic. # 02188495</div>
+</footer>
+</div>
+<iframe name="gf_iframe" style="display:none"></iframe>
+<script>
+let submitted = false;
+const KEY = 'llform-prelisting';
+let LS; try { LS = window.localStorage; LS.getItem(KEY); } catch (e) { LS = null; }
+const gf = document.getElementById('gf');
+if (LS) {
+  document.getElementById('savenote').textContent = 'Your progress saves automatically on this device — come back any time before submitting.';
+  const store = JSON.parse(LS.getItem(KEY) || '{}');
+  for (const el of gf.elements) {
+    if (!el.name || el.type === 'hidden') continue;
+    const v = store[el.name];
+    if (v === undefined) continue;
+    if (el.type === 'radio' || el.type === 'checkbox') {
+      if (Array.isArray(v) ? v.includes(el.value) : v === el.value) el.checked = true;
+    } else el.value = v;
+  }
+  gf.addEventListener('input', function() {
+    const d = {};
+    for (const el of gf.elements) {
+      if (!el.name || el.type === 'hidden' || el.tagName === 'BUTTON') continue;
+      if (el.type === 'radio') { if (el.checked) d[el.name] = el.value; }
+      else if (el.type === 'checkbox') { if (el.checked) (d[el.name] = d[el.name] || []).push(el.value); }
+      else d[el.name] = el.value;
+    }
+    LS.setItem(KEY, JSON.stringify(d));
+  });
+}
+gf.addEventListener('submit', function() {
+  document.getElementById('emailmirror').value = document.getElementById('emailfield').value;
+  submitted = true;
+});
+document.querySelector('iframe[name=gf_iframe]').addEventListener('load', function() {
+  if (!submitted) return;
+  if (LS) LS.removeItem(KEY);
+  document.getElementById('formwrap').style.display = 'none';
+  document.getElementById('thanks').style.display = 'block';
+  window.scrollTo(0, 0);
+});
+</script>
+</body></html>
