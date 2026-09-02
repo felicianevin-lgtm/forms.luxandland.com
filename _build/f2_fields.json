@@ -1,0 +1,314 @@
+[
+ {
+  "type": 0,
+  "title": "Street address",
+  "entry": 773275213,
+  "opts": [],
+  "req": true,
+  "row": null
+ },
+ {
+  "type": 0,
+  "title": "Street address line 2",
+  "entry": 650315903,
+  "opts": [],
+  "req": false,
+  "row": null
+ },
+ {
+  "type": 0,
+  "title": "City",
+  "entry": 1624767070,
+  "opts": [],
+  "req": false,
+  "row": null
+ },
+ {
+  "type": 0,
+  "title": "State",
+  "entry": 1019257615,
+  "opts": [],
+  "req": false,
+  "row": null
+ },
+ {
+  "type": 0,
+  "title": "Zip code",
+  "entry": 1738211056,
+  "opts": [],
+  "req": false,
+  "row": null
+ },
+ {
+  "type": 2,
+  "title": "Is mail received at home or at a cluster mailbox?",
+  "entry": 1712376484,
+  "opts": [
+   "Home",
+   "Cluster Mailbox",
+   "PO Box / Other"
+  ],
+  "req": false,
+  "row": null
+ },
+ {
+  "type": 0,
+  "title": "Cluster mailbox number (if applicable)",
+  "entry": 926296806,
+  "opts": [],
+  "req": false,
+  "row": null
+ },
+ {
+  "type": 0,
+  "title": "Number of mailbox keys",
+  "entry": 1254131573,
+  "opts": [],
+  "req": false,
+  "row": null
+ },
+ {
+  "type": 3,
+  "title": "Trash pickup day",
+  "entry": 123320362,
+  "opts": [
+   "Monday \u2014 AM",
+   "Monday \u2014 PM",
+   "Tuesday \u2014 AM",
+   "Tuesday \u2014 PM",
+   "Wednesday \u2014 AM",
+   "Wednesday \u2014 PM",
+   "Thursday \u2014 AM",
+   "Thursday \u2014 PM",
+   "Friday \u2014 AM",
+   "Friday \u2014 PM",
+   "Saturday \u2014 AM",
+   "Saturday \u2014 PM",
+   "Sunday \u2014 AM",
+   "Sunday \u2014 PM"
+  ],
+  "req": false,
+  "row": null
+ },
+ {
+  "type": 3,
+  "title": "Recycling pickup day",
+  "entry": 1748395228,
+  "opts": [
+   "Monday \u2014 AM",
+   "Monday \u2014 PM",
+   "Tuesday \u2014 AM",
+   "Tuesday \u2014 PM",
+   "Wednesday \u2014 AM",
+   "Wednesday \u2014 PM",
+   "Thursday \u2014 AM",
+   "Thursday \u2014 PM",
+   "Friday \u2014 AM",
+   "Friday \u2014 PM",
+   "Saturday \u2014 AM",
+   "Saturday \u2014 PM",
+   "Sunday \u2014 AM",
+   "Sunday \u2014 PM"
+  ],
+  "req": false,
+  "row": null
+ },
+ {
+  "type": 2,
+  "title": "Do you lease or own your propane tank?",
+  "entry": 858268496,
+  "opts": [
+   "Lease",
+   "Own",
+   "Does not apply"
+  ],
+  "req": false,
+  "row": null
+ },
+ {
+  "type": 2,
+  "title": "Do you lease or own your solar?",
+  "entry": 1501340647,
+  "opts": [
+   "Own",
+   "Lease",
+   "Power Purchase Agreement",
+   "Purchased with personal loan",
+   "Does not apply"
+  ],
+  "req": false,
+  "row": null
+ },
+ {
+  "type": "section",
+  "title": "Utility Providers"
+ },
+ {
+  "type": 0,
+  "title": "Water provider",
+  "entry": 74096612,
+  "opts": [],
+  "req": false,
+  "row": null
+ },
+ {
+  "type": 0,
+  "title": "Gas provider",
+  "entry": 929760293,
+  "opts": [],
+  "req": false,
+  "row": null
+ },
+ {
+  "type": 0,
+  "title": "Electricity provider",
+  "entry": 134277763,
+  "opts": [],
+  "req": false,
+  "row": null
+ },
+ {
+  "type": 0,
+  "title": "Internet provider",
+  "entry": 428230950,
+  "opts": [],
+  "req": false,
+  "row": null
+ },
+ {
+  "type": 0,
+  "title": "Cable provider",
+  "entry": 885835564,
+  "opts": [],
+  "req": false,
+  "row": null
+ },
+ {
+  "type": 0,
+  "title": "Lawn provider",
+  "entry": 631299374,
+  "opts": [],
+  "req": false,
+  "row": null
+ },
+ {
+  "type": 0,
+  "title": "Pool provider",
+  "entry": 329778605,
+  "opts": [],
+  "req": false,
+  "row": null
+ },
+ {
+  "type": 0,
+  "title": "Solar provider",
+  "entry": 493968601,
+  "opts": [],
+  "req": false,
+  "row": null
+ },
+ {
+  "type": 0,
+  "title": "Pest Control provider",
+  "entry": 665232608,
+  "opts": [],
+  "req": false,
+  "row": null
+ },
+ {
+  "type": 0,
+  "title": "Garbage provider",
+  "entry": 6958537,
+  "opts": [],
+  "req": false,
+  "row": null
+ },
+ {
+  "type": 0,
+  "title": "Sewer / Septic provider",
+  "entry": 1432867540,
+  "opts": [],
+  "req": false,
+  "row": null
+ },
+ {
+  "type": 0,
+  "title": "Other provider",
+  "entry": 1533049666,
+  "opts": [],
+  "req": false,
+  "row": null
+ },
+ {
+  "type": "section",
+  "title": "Keys, Remotes & Codes"
+ },
+ {
+  "type": 0,
+  "title": "Patio door",
+  "entry": 823017840,
+  "opts": [],
+  "req": false,
+  "row": null
+ },
+ {
+  "type": 0,
+  "title": "Garage door remotes",
+  "entry": 627637285,
+  "opts": [],
+  "req": false,
+  "row": null
+ },
+ {
+  "type": 0,
+  "title": "Main door keys",
+  "entry": 579807198,
+  "opts": [],
+  "req": false,
+  "row": null
+ },
+ {
+  "type": 0,
+  "title": "Gate code / remote",
+  "entry": 668467258,
+  "opts": [],
+  "req": false,
+  "row": null
+ },
+ {
+  "type": 0,
+  "title": "Other",
+  "entry": 1766002593,
+  "opts": [],
+  "req": false,
+  "row": null
+ },
+ {
+  "type": "section",
+  "title": "Security"
+ },
+ {
+  "type": 0,
+  "title": "Alarm system provider",
+  "entry": 17717533,
+  "opts": [],
+  "req": false,
+  "row": null
+ },
+ {
+  "type": 0,
+  "title": "Security camera provider",
+  "entry": 567646919,
+  "opts": [],
+  "req": false,
+  "row": null
+ },
+ {
+  "type": 1,
+  "title": "Additional notes for the new owners",
+  "entry": 578003365,
+  "opts": [],
+  "req": false,
+  "row": null
+ }
+]

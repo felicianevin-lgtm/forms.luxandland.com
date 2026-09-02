@@ -1,0 +1,678 @@
+[
+ {
+  "type": 0,
+  "title": "Property address",
+  "entry": 827552136,
+  "opts": [],
+  "req": true,
+  "row": null
+ },
+ {
+  "type": 0,
+  "title": "Seller name(s)",
+  "entry": 1345065087,
+  "opts": [],
+  "req": true,
+  "row": null
+ },
+ {
+  "type": 0,
+  "title": "Best phone number",
+  "entry": 1963402988,
+  "opts": [],
+  "req": false,
+  "row": null
+ },
+ {
+  "type": 2,
+  "title": "OK to text you?",
+  "entry": 1121906251,
+  "opts": [
+   "Yes",
+   "No"
+  ],
+  "req": false,
+  "row": null
+ },
+ {
+  "type": 0,
+  "title": "Email(s)",
+  "entry": 1467055384,
+  "opts": [],
+  "req": false,
+  "row": null
+ },
+ {
+  "type": "section",
+  "title": "Your Story"
+ },
+ {
+  "type": 1,
+  "title": "What improvements have you made to the home?",
+  "entry": 43762474,
+  "opts": [],
+  "req": false,
+  "row": null
+ },
+ {
+  "type": 1,
+  "title": "What are your favorite features? Least favorite?",
+  "entry": 1665636957,
+  "opts": [],
+  "req": false,
+  "row": null
+ },
+ {
+  "type": 1,
+  "title": "Why did you decide to buy this home?",
+  "entry": 90383954,
+  "opts": [],
+  "req": false,
+  "row": null
+ },
+ {
+  "type": 0,
+  "title": "Where are you moving?",
+  "entry": 830175175,
+  "opts": [],
+  "req": false,
+  "row": null
+ },
+ {
+  "type": 2,
+  "title": "Would you like an agent referral where you are headed?",
+  "entry": 660936438,
+  "opts": [
+   "Yes",
+   "No"
+  ],
+  "req": false,
+  "row": null
+ },
+ {
+  "type": 1,
+  "title": "Why are you moving?",
+  "entry": 1487101298,
+  "opts": [],
+  "req": false,
+  "row": null
+ },
+ {
+  "type": 0,
+  "title": "By what date would you like the home sold?",
+  "entry": 822519915,
+  "opts": [],
+  "req": false,
+  "row": null
+ },
+ {
+  "type": 1,
+  "title": "What is important about this move, to you?",
+  "entry": 985506863,
+  "opts": [],
+  "req": false,
+  "row": null
+ },
+ {
+  "type": 0,
+  "title": "When did you last sell a home?",
+  "entry": 705324011,
+  "opts": [],
+  "req": false,
+  "row": null
+ },
+ {
+  "type": 1,
+  "title": "What did you like or dislike about that process?",
+  "entry": 1579046643,
+  "opts": [],
+  "req": false,
+  "row": null
+ },
+ {
+  "type": 1,
+  "title": "What qualities are you looking for in a REALTOR\u00ae?",
+  "entry": 750897930,
+  "opts": [],
+  "req": false,
+  "row": null
+ },
+ {
+  "type": "section",
+  "title": "What Stays / What Goes"
+ },
+ {
+  "type": 7,
+  "title": "For each item, tell us whether it stays with the home, goes with you, or is negotiable.",
+  "entry": 1748737277,
+  "opts": [
+   "Stays",
+   "Goes",
+   "Negotiable"
+  ],
+  "req": false,
+  "row": [
+   "Washer"
+  ]
+ },
+ {
+  "type": 7,
+  "title": "For each item, tell us whether it stays with the home, goes with you, or is negotiable.",
+  "entry": 423806869,
+  "opts": [
+   "Stays",
+   "Goes",
+   "Negotiable"
+  ],
+  "req": false,
+  "row": [
+   "Dryer"
+  ]
+ },
+ {
+  "type": 7,
+  "title": "For each item, tell us whether it stays with the home, goes with you, or is negotiable.",
+  "entry": 1598056236,
+  "opts": [
+   "Stays",
+   "Goes",
+   "Negotiable"
+  ],
+  "req": false,
+  "row": [
+   "Refrigerator"
+  ]
+ },
+ {
+  "type": 7,
+  "title": "For each item, tell us whether it stays with the home, goes with you, or is negotiable.",
+  "entry": 831330677,
+  "opts": [
+   "Stays",
+   "Goes",
+   "Negotiable"
+  ],
+  "req": false,
+  "row": [
+   "Range / Oven"
+  ]
+ },
+ {
+  "type": 7,
+  "title": "For each item, tell us whether it stays with the home, goes with you, or is negotiable.",
+  "entry": 1367148601,
+  "opts": [
+   "Stays",
+   "Goes",
+   "Negotiable"
+  ],
+  "req": false,
+  "row": [
+   "Spa"
+  ]
+ },
+ {
+  "type": 7,
+  "title": "For each item, tell us whether it stays with the home, goes with you, or is negotiable.",
+  "entry": 2114626660,
+  "opts": [
+   "Stays",
+   "Goes",
+   "Negotiable"
+  ],
+  "req": false,
+  "row": [
+   "Fountain"
+  ]
+ },
+ {
+  "type": 7,
+  "title": "For each item, tell us whether it stays with the home, goes with you, or is negotiable.",
+  "entry": 1304874308,
+  "opts": [
+   "Stays",
+   "Goes",
+   "Negotiable"
+  ],
+  "req": false,
+  "row": [
+   "Mounted TVs & brackets"
+  ]
+ },
+ {
+  "type": 7,
+  "title": "For each item, tell us whether it stays with the home, goes with you, or is negotiable.",
+  "entry": 68014029,
+  "opts": [
+   "Stays",
+   "Goes",
+   "Negotiable"
+  ],
+  "req": false,
+  "row": [
+   "Window coverings"
+  ]
+ },
+ {
+  "type": 7,
+  "title": "For each item, tell us whether it stays with the home, goes with you, or is negotiable.",
+  "entry": 574334054,
+  "opts": [
+   "Stays",
+   "Goes",
+   "Negotiable"
+  ],
+  "req": false,
+  "row": [
+   "Shed / Playset"
+  ]
+ },
+ {
+  "type": 7,
+  "title": "For each item, tell us whether it stays with the home, goes with you, or is negotiable.",
+  "entry": 1045262994,
+  "opts": [
+   "Stays",
+   "Goes",
+   "Negotiable"
+  ],
+  "req": false,
+  "row": [
+   "Potted plants"
+  ]
+ },
+ {
+  "type": "section",
+  "title": "Home Systems & Ages"
+ },
+ {
+  "type": 0,
+  "title": "HVAC age",
+  "entry": 495028772,
+  "opts": [],
+  "req": false,
+  "row": null
+ },
+ {
+  "type": 0,
+  "title": "Roof age",
+  "entry": 390414237,
+  "opts": [],
+  "req": false,
+  "row": null
+ },
+ {
+  "type": 0,
+  "title": "Water heater age",
+  "entry": 353993993,
+  "opts": [],
+  "req": false,
+  "row": null
+ },
+ {
+  "type": 2,
+  "title": "Is the water heater tankless?",
+  "entry": 960637750,
+  "opts": [
+   "Yes",
+   "No",
+   "Not sure"
+  ],
+  "req": false,
+  "row": null
+ },
+ {
+  "type": 2,
+  "title": "Is the home on a well?",
+  "entry": 781935906,
+  "opts": [
+   "Yes",
+   "No"
+  ],
+  "req": false,
+  "row": null
+ },
+ {
+  "type": 0,
+  "title": "If well: when was it last inspected?",
+  "entry": 2110559381,
+  "opts": [],
+  "req": false,
+  "row": null
+ },
+ {
+  "type": 2,
+  "title": "Is the home on septic?",
+  "entry": 949857816,
+  "opts": [
+   "Yes",
+   "No"
+  ],
+  "req": false,
+  "row": null
+ },
+ {
+  "type": 0,
+  "title": "If septic: when was it last pumped?",
+  "entry": 723323825,
+  "opts": [],
+  "req": false,
+  "row": null
+ },
+ {
+  "type": 2,
+  "title": "Propane?",
+  "entry": 1260722833,
+  "opts": [
+   "Yes \u2014 leased tank",
+   "Yes \u2014 owned tank",
+   "No"
+  ],
+  "req": false,
+  "row": null
+ },
+ {
+  "type": 0,
+  "title": "Propane company (if any)",
+  "entry": 2085597745,
+  "opts": [],
+  "req": false,
+  "row": null
+ },
+ {
+  "type": 0,
+  "title": "Internet provider",
+  "entry": 74563022,
+  "opts": [],
+  "req": false,
+  "row": null
+ },
+ {
+  "type": 0,
+  "title": "Homeowners insurance provider",
+  "entry": 866693874,
+  "opts": [],
+  "req": false,
+  "row": null
+ },
+ {
+  "type": 2,
+  "title": "Smoke detectors present?",
+  "entry": 724011598,
+  "opts": [
+   "Yes",
+   "No",
+   "Not sure"
+  ],
+  "req": false,
+  "row": null
+ },
+ {
+  "type": 2,
+  "title": "Carbon-monoxide detectors present?",
+  "entry": 529007385,
+  "opts": [
+   "Yes",
+   "No",
+   "Not sure"
+  ],
+  "req": false,
+  "row": null
+ },
+ {
+  "type": "section",
+  "title": "Solar & Leased Equipment"
+ },
+ {
+  "type": 2,
+  "title": "Does the home have solar?",
+  "entry": 1451939080,
+  "opts": [
+   "Yes \u2014 owned",
+   "Yes \u2014 leased",
+   "Yes \u2014 Power Purchase Agreement",
+   "Yes \u2014 purchased with personal loan",
+   "No"
+  ],
+  "req": false,
+  "row": null
+ },
+ {
+  "type": 0,
+  "title": "If leased/PPA: monthly payment",
+  "entry": 1243608578,
+  "opts": [],
+  "req": false,
+  "row": null
+ },
+ {
+  "type": 0,
+  "title": "Solar company",
+  "entry": 2085158478,
+  "opts": [],
+  "req": false,
+  "row": null
+ },
+ {
+  "type": 1,
+  "title": "Any other leased or financed equipment? (water softener, propane tank, alarm \u2014 item / company / owned or leased)",
+  "entry": 2003936658,
+  "opts": [],
+  "req": false,
+  "row": null
+ },
+ {
+  "type": "section",
+  "title": "Cameras & Recording"
+ },
+ {
+  "type": 2,
+  "title": "Are there active cameras, video doorbells, or audio recording on the property?",
+  "entry": 2112679212,
+  "opts": [
+   "Yes",
+   "No"
+  ],
+  "req": false,
+  "row": null
+ },
+ {
+  "type": 0,
+  "title": "If yes: where?",
+  "entry": 1600962506,
+  "opts": [],
+  "req": false,
+  "row": null
+ },
+ {
+  "type": 2,
+  "title": "Do the cameras stay with the house?",
+  "entry": 260616332,
+  "opts": [
+   "Stay",
+   "Go with us",
+   "Does not apply"
+  ],
+  "req": false,
+  "row": null
+ },
+ {
+  "type": "section",
+  "title": "HOA / Association"
+ },
+ {
+  "type": 2,
+  "title": "Is there an HOA or association?",
+  "entry": 1070937778,
+  "opts": [
+   "Yes",
+   "No"
+  ],
+  "req": false,
+  "row": null
+ },
+ {
+  "type": 0,
+  "title": "Dues amount",
+  "entry": 247291875,
+  "opts": [],
+  "req": false,
+  "row": null
+ },
+ {
+  "type": 2,
+  "title": "Dues frequency",
+  "entry": 1840922718,
+  "opts": [
+   "Monthly",
+   "Quarterly",
+   "Semi-Annual",
+   "Annually"
+  ],
+  "req": false,
+  "row": null
+ },
+ {
+  "type": 2,
+  "title": "Is membership mandatory?",
+  "entry": 743622249,
+  "opts": [
+   "Yes",
+   "No"
+  ],
+  "req": false,
+  "row": null
+ },
+ {
+  "type": 4,
+  "title": "What do the dues cover?",
+  "entry": 2133882872,
+  "opts": [
+   "Common areas",
+   "Pool",
+   "Trash",
+   "Water",
+   "Sewer",
+   "Insurance",
+   "Exterior maintenance",
+   "Grounds",
+   "Management",
+   "Security",
+   "Roof",
+   "Road",
+   "Cable/Internet",
+   "Other"
+  ],
+  "req": false,
+  "row": null
+ },
+ {
+  "type": 0,
+  "title": "Association name",
+  "entry": 550706868,
+  "opts": [],
+  "req": false,
+  "row": null
+ },
+ {
+  "type": 0,
+  "title": "Association phone / management company",
+  "entry": 540606899,
+  "opts": [],
+  "req": false,
+  "row": null
+ },
+ {
+  "type": 0,
+  "title": "Amenities (clubhouse, gym, tennis, trails, gate\u2026)",
+  "entry": 1133393821,
+  "opts": [],
+  "req": false,
+  "row": null
+ },
+ {
+  "type": 2,
+  "title": "Any current special assessment or litigation?",
+  "entry": 1286809337,
+  "opts": [
+   "Yes",
+   "No",
+   "Unknown"
+  ],
+  "req": false,
+  "row": null
+ },
+ {
+  "type": "section",
+  "title": "Living & Showings"
+ },
+ {
+  "type": 2,
+  "title": "Who lives in the home?",
+  "entry": 1751943577,
+  "opts": [
+   "Owner",
+   "Tenant",
+   "Vacant"
+  ],
+  "req": false,
+  "row": null
+ },
+ {
+  "type": 2,
+  "title": "Pets on the property?",
+  "entry": 1147560537,
+  "opts": [
+   "Yes",
+   "No"
+  ],
+  "req": false,
+  "row": null
+ },
+ {
+  "type": 0,
+  "title": "Pet types & names",
+  "entry": 92551728,
+  "opts": [],
+  "req": false,
+  "row": null
+ },
+ {
+  "type": 1,
+  "title": "Plan for pets during showings (crated, removed, in the yard\u2026)",
+  "entry": 81290783,
+  "opts": [],
+  "req": false,
+  "row": null
+ },
+ {
+  "type": 2,
+  "title": "How much notice do you need to step out for a showing?",
+  "entry": 983298628,
+  "opts": [
+   "None",
+   "1 hour",
+   "2 hours",
+   "4 hours",
+   "24 hours"
+  ],
+  "req": false,
+  "row": null
+ },
+ {
+  "type": 0,
+  "title": "Any restricted hours or days for showings?",
+  "entry": 635027875,
+  "opts": [],
+  "req": false,
+  "row": null
+ },
+ {
+  "type": 1,
+  "title": "Availability / access notes for our vendors (photographer, stager, sign installer, inspector)",
+  "entry": 340967510,
+  "opts": [],
+  "req": false,
+  "row": null
+ }
+]
