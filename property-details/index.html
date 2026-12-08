@@ -98,6 +98,7 @@
 <div class="f"><label class="t">Security camera provider</label><input type="text" name="entry.567646919"></div>
 <div class="f"><label class="t">Additional notes for the new owners</label><textarea name="entry.578003365"></textarea></div>
 </div>
+<div aria-hidden="true" style="position:absolute;left:-9999px;top:auto;width:1px;height:1px;overflow:hidden;"><label>Leave this field empty<input type="text" id="hp_website" tabindex="-1" autocomplete="off"></label></div>
 <div class="submitrow"><button type="submit">Submit</button><p class="note">Skip anything that doesn&rsquo;t apply &mdash; every answer helps.</p><p class="note" id="savenote" style="margin-top:.2rem"></p></div>
 </form></div>
   <div class="thanks" id="thanks">
@@ -145,7 +146,19 @@ if (LS) {
     LS.setItem(KEY, JSON.stringify(d));
   });
 }
-gf.addEventListener('submit', function() {
+const loadedAt = Date.now();
+let human = false;
+['keydown','pointerdown','touchstart'].forEach(function(t) { document.addEventListener(t, function() { human = true; }, { once: true, passive: true }); });
+function looksLikeBot() {
+  return document.getElementById('hp_website').value !== '' || !human || (Date.now() - loadedAt) < 4000;
+}
+gf.addEventListener('submit', function(ev) {
+  if (looksLikeBot()) {
+    ev.preventDefault();
+    document.getElementById('formwrap').style.display = 'none';
+    document.getElementById('thanks').style.display = 'block';
+    return;
+  }
   
   submitted = true;
 });
